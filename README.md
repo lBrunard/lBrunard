@@ -3,7 +3,7 @@
 ## About Me
 - 💻 I am a Computer Science student at ULB, passionate about software development and technology in general. 
 - 💡 I am also pursuing studies in Electronics.
-- 🤝 I would be happy to collaborate on interesting projects!
+
 
 
 ## Contacts
@@ -14,21 +14,21 @@
 ### Programming
 <p align="center">
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,py,sqlite,bash,java,matlab,octave,r" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,sqlite,bash,java,octave,r,postgre,rust" />
   </a>
 </p>
 
 ### Operating system
 <p align="center">
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=apple,arch,linux" />
+    <img src="https://skillicons.dev/icons?i=apple" />
   </a>
 </p>
 
 ### IDE's / Editors
 <p align="center">
 <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vscode,vim,typst,notion" />
+    <img src="https://skillicons.dev/icons?i=vscode,vim,typst" />
   </a>
 </p>
 
